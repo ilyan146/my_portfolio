@@ -19,7 +19,8 @@ To preview it, open `static_html/index.html` in a browser.
 
 - **Add a project:** in `static_html/index.html`, copy an `<article class="project">` block under More projects and change the link, date, description and tags.
 - **Feature a project:** place an `<article class="post">` in `#projects` in display order, removing any duplicate under More projects. Copy `single.html` to a new page in `static_html/` and update its metadata, walkthrough, diagram, design choices and tools. Put images in `static_html/images/`. Link the title, image and **How it works** button to the page; only link **Source code** to a public repository.
-- **Add a skill:** add an `<li>` to the right list under `<!-- Skills -->` in `index.html`.
+- **Update the profile:** edit `static_html/skills.html`, `static_html/about.html` or `static_html/contact.html`. Add skills as `<li>` items in the relevant group and link to a project that demonstrates them.
+- **Change navigation:** keep the header links and slide-out menu in sync across all pages in `static_html/`. The site uses plain HTML without a build step.
 - **Change the styling:** edit `assets/css/custom.css`. `main.css` is the original template.
 
 

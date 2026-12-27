@@ -2,10 +2,7 @@
 
 /* Stop the fixed header covering a section when a menu link jumps to it. */
 	#projects,
-	#more-projects,
-	#about,
-	#skills,
-	#footer {
+	#more-projects {
 		scroll-margin-top: 5em;
 	}
 
@@ -142,12 +139,63 @@
 		padding: 0.2em 0.75em;
 	}
 
-	#skills h3 {
-		margin: 0 0 1em 0;
+/* Profile pages */
+
+	#header .links [aria-current="page"],
+	#menu .links [aria-current="page"] h3 {
+		color: #14756e;
+		font-weight: 800;
 	}
 
-	#skills > :last-child {
+	.profile {
+		max-width: 72em;
+		margin-inline: auto;
+	}
+
+	.profile > header .title {
+		padding-block: 2.25em;
+	}
+
+	.profile > p {
+		max-width: 68ch;
+	}
+
+	.profile-grid {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 2em 3em;
+		margin-bottom: 2.5em;
+	}
+
+	.profile-grid section {
+		border-top: solid 1px rgba(160, 160, 160, 0.3);
+		padding-top: 1.5em;
+	}
+
+	.profile-grid h3,
+	.profile-grid p {
+		margin-bottom: 0.75em;
+	}
+
+	.profile-grid section > :last-child {
 		margin-bottom: 0;
+	}
+
+	.profile-grid .icon {
+		color: #14756e;
+		margin-right: 0.5em;
+	}
+
+	@media screen and (max-width: 980px) {
+		.profile > header .title {
+			padding: 0;
+		}
+	}
+
+	@media screen and (max-width: 736px) {
+		.profile-grid {
+			grid-template-columns: 1fr;
+		}
 	}
 
 /* More projects */
