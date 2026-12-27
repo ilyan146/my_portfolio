@@ -1,0 +1,159 @@
+<!DOCTYPE HTML>
+<!--
+	Future Imperfect by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>Weather Web Scraper | Mohamed Ilyan</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="How Weather Web Scraper works: a temperature history built one reading at a time." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
+	</head>
+	<body class="single is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<h1><a href="index.html">Dev Portfolio</a></h1>
+						<nav class="links">
+							<ul>
+								<li><a href="index.html#projects">Projects</a></li>
+								<li><a href="index.html#more-projects">More projects</a></li>
+								<li><a href="index.html#skills">Skills</a></li>
+								<li><a href="index.html#about">About</a></li>
+								<li><a href="#footer">Contact</a></li>
+							</ul>
+						</nav>
+						<nav class="main">
+							<ul>
+								<li class="menu">
+									<a class="fa-bars" href="#menu">Menu</a>
+								</li>
+							</ul>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<section id="menu">
+
+						<!-- Links -->
+							<section>
+								<ul class="links">
+									<li>
+										<a href="index.html#projects">
+											<h3>Projects</h3>
+											<p>Featured work and how it works</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#more-projects">
+											<h3>More projects</h3>
+											<p>Smaller apps, experiments and early work</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#skills">
+											<h3>Skills</h3>
+											<p>Languages, frameworks and platforms</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#about">
+											<h3>About</h3>
+											<p>Who I am and what I do</p>
+										</a>
+									</li>
+								</ul>
+							</section>
+
+						<!-- Actions -->
+							<section>
+								<ul class="actions stacked">
+									<li><a href="https://github.com/ilyan146" class="button large fit">GitHub</a></li>
+									<li><a href="https://www.linkedin.com/in/mohamedilyan/" class="button large fit">LinkedIn</a></li>
+									<li><a href="mailto:ilyan146@gmail.com" class="button large fit">Email me</a></li>
+								</ul>
+							</section>
+
+					</section>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Post -->
+							<article class="post">
+								<header>
+									<div class="title">
+										<h2>Weather Web Scraper</h2>
+										<p>A temperature history built one reading at a time</p>
+									</div>
+									<div class="meta">
+										<time class="published" datetime="2023-05">May 2023</time>
+										<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
+									</div>
+								</header>
+								<span class="image featured"><img src="images/weather-scraper.svg" width="800" height="440" alt="Illustrative line chart of sample temperatures recorded over an hour, rising from 14.5 to 15.7 degrees Celsius." /></span>
+								<p>A page that displays only the latest temperature loses the previous reading as soon as it changes. This project keeps a local history and turns it into an interactive chart. The illustration above uses sample values.</p>
+
+								<h3>How it works</h3>
+								<ol>
+									<li>On each run, Requests downloads the HTML of the page that displays the temperature.</li>
+									<li>Selectorlib reads the extraction rules from a YAML file and finds the temperature in the page.</li>
+									<li>The scraper pairs the value with the local collection time and inserts a row into the SQLite database.</li>
+									<li>The app queries the stored dates and temperatures. Plotly Express draws a line chart and Streamlit displays it.</li>
+								</ol>
+								<figure>
+									<img src="images/weather-scraper-architecture.svg" width="700" height="500" loading="lazy" alt="Requests fetches the page. Selectorlib uses YAML rules to extract the temperature. SQLite stores each value with its timestamp and Plotly charts the history in Streamlit." />
+								</figure>
+
+								<h3>Design choices</h3>
+								<ul>
+									<li><strong>Page layout and storage are separate.</strong> If the temperature moves to a different part of the page, the selector can change without rewriting the database or chart code.</li>
+									<li><strong>Readings survive a restart.</strong> Each run adds a row instead of replacing the previous value. The chart reads the saved observations, not a forecast or a continuous live feed.</li>
+								</ul>
+
+								<h3>Built with</h3>
+								<ul class="tags">
+									<li>Python</li>
+									<li>Requests</li>
+									<li>Selectorlib</li>
+									<li>SQLite</li>
+									<li>Plotly Express</li>
+									<li>Streamlit</li>
+								</ul>
+								<footer>
+									<ul class="actions">
+										<li><a href="index.html#projects" class="button large">All projects</a></li>
+									</ul>
+								</footer>
+							</article>
+
+					</div>
+
+				<!-- Footer -->
+					<section id="footer">
+						<ul class="icons">
+							<li><a href="https://github.com/ilyan146" class="icon brands fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
+							<li><a href="https://www.linkedin.com/in/mohamedilyan/" class="icon brands fa-linkedin" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
+							<li><a href="mailto:ilyan146@gmail.com" class="icon solid fa-envelope" aria-label="Email"><span class="label">Email</span></a></li>
+						</ul>
+						<p class="copyright">&copy; Mohamed Ilyan. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+					</section>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

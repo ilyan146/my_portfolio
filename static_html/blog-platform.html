@@ -1,0 +1,162 @@
+<!DOCTYPE HTML>
+<!--
+	Future Imperfect by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>Blog Platform | Mohamed Ilyan</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="How Blog Platform works: a multi-user platform where an AI agent drafts five-minute reads." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
+	</head>
+	<body class="single is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<h1><a href="index.html">Dev Portfolio</a></h1>
+						<nav class="links">
+							<ul>
+								<li><a href="index.html#projects">Projects</a></li>
+								<li><a href="index.html#more-projects">More projects</a></li>
+								<li><a href="index.html#skills">Skills</a></li>
+								<li><a href="index.html#about">About</a></li>
+								<li><a href="#footer">Contact</a></li>
+							</ul>
+						</nav>
+						<nav class="main">
+							<ul>
+								<li class="menu">
+									<a class="fa-bars" href="#menu">Menu</a>
+								</li>
+							</ul>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<section id="menu">
+
+						<!-- Links -->
+							<section>
+								<ul class="links">
+									<li>
+										<a href="index.html#projects">
+											<h3>Projects</h3>
+											<p>Featured work and how it works</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#more-projects">
+											<h3>More projects</h3>
+											<p>Smaller apps, experiments and early work</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#skills">
+											<h3>Skills</h3>
+											<p>Languages, frameworks and platforms</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#about">
+											<h3>About</h3>
+											<p>Who I am and what I do</p>
+										</a>
+									</li>
+								</ul>
+							</section>
+
+						<!-- Actions -->
+							<section>
+								<ul class="actions stacked">
+									<li><a href="https://github.com/ilyan146" class="button large fit">GitHub</a></li>
+									<li><a href="https://www.linkedin.com/in/mohamedilyan/" class="button large fit">LinkedIn</a></li>
+									<li><a href="mailto:ilyan146@gmail.com" class="button large fit">Email me</a></li>
+								</ul>
+							</section>
+
+					</section>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Post -->
+							<article class="post">
+								<header>
+									<div class="title">
+										<h2>Blog Platform</h2>
+										<p>A multi-user platform where an AI agent drafts five-minute reads</p>
+									</div>
+									<div class="meta">
+										<time class="published" datetime="2026-07">July 2026</time>
+										<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
+									</div>
+								</header>
+								<span class="image featured"><img src="images/blog-platform.webp" width="1600" height="1000" alt="The draft editor, with the title, excerpt and Markdown body of a sample post ready to edit." /></span>
+								<p>The author sets the topic, tone and audience. An AI agent prepares a first draft, but the author can change the title, edit the Markdown and decide when the post goes public.</p>
+
+								<h3>How it works</h3>
+								<ol>
+									<li>Sign in to the React app and create a brief. FastAPI saves it as a pending draft in PostgreSQL.</li>
+									<li>Start generation. The draft service marks the draft as generating and sends the brief to a standalone Pydantic AI writer.</li>
+									<li>The writer returns a title, excerpt, Markdown body and tags. The service saves a valid result as ready for review. If generation fails, the draft is marked as failed.</li>
+									<li>Review and edit the draft. Publishing makes the article available to readers in the public feed.</li>
+								</ol>
+								<figure>
+									<img src="images/blog-platform-architecture.svg" width="700" height="500" loading="lazy" alt="The React editor talks to a FastAPI service that stores drafts in PostgreSQL and calls a Pydantic AI writer backed by Azure OpenAI. Authors review the draft before publishing." />
+								</figure>
+
+								<h3>Design choices</h3>
+								<ul>
+									<li><strong>The writer is a separate package.</strong> It takes a brief and returns a draft without using the web framework or database. Tests can substitute a predictable writer and exercise the publishing flow without a model call.</li>
+									<li><strong>Drafts have explicit states.</strong> The editor can distinguish a draft still being written from one that failed or is ready to edit. A successful generation does not publish anything.</li>
+								</ul>
+
+								<h3>Built with</h3>
+								<ul class="tags">
+									<li>Python</li>
+									<li>Pydantic AI</li>
+									<li>Azure OpenAI</li>
+									<li>FastAPI</li>
+									<li>PostgreSQL</li>
+									<li>React</li>
+									<li>TypeScript</li>
+									<li>Docker</li>
+								</ul>
+								<footer>
+									<ul class="actions">
+										<li><a href="https://github.com/ilyan146/blog_platform" class="button large">Source code</a></li>
+										<li><a href="index.html#projects" class="button large">All projects</a></li>
+									</ul>
+								</footer>
+							</article>
+
+					</div>
+
+				<!-- Footer -->
+					<section id="footer">
+						<ul class="icons">
+							<li><a href="https://github.com/ilyan146" class="icon brands fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
+							<li><a href="https://www.linkedin.com/in/mohamedilyan/" class="icon brands fa-linkedin" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
+							<li><a href="mailto:ilyan146@gmail.com" class="icon solid fa-envelope" aria-label="Email"><span class="label">Email</span></a></li>
+						</ul>
+						<p class="copyright">&copy; Mohamed Ilyan. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+					</section>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

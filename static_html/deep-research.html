@@ -1,0 +1,159 @@
+<!DOCTYPE HTML>
+<!--
+	Future Imperfect by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>Deep Research | Mohamed Ilyan</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="How Deep Research works: from a broad question to a focused research report." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
+	</head>
+	<body class="single is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<h1><a href="index.html">Dev Portfolio</a></h1>
+						<nav class="links">
+							<ul>
+								<li><a href="index.html#projects">Projects</a></li>
+								<li><a href="index.html#more-projects">More projects</a></li>
+								<li><a href="index.html#skills">Skills</a></li>
+								<li><a href="index.html#about">About</a></li>
+								<li><a href="#footer">Contact</a></li>
+							</ul>
+						</nav>
+						<nav class="main">
+							<ul>
+								<li class="menu">
+									<a class="fa-bars" href="#menu">Menu</a>
+								</li>
+							</ul>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<section id="menu">
+
+						<!-- Links -->
+							<section>
+								<ul class="links">
+									<li>
+										<a href="index.html#projects">
+											<h3>Projects</h3>
+											<p>Featured work and how it works</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#more-projects">
+											<h3>More projects</h3>
+											<p>Smaller apps, experiments and early work</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#skills">
+											<h3>Skills</h3>
+											<p>Languages, frameworks and platforms</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#about">
+											<h3>About</h3>
+											<p>Who I am and what I do</p>
+										</a>
+									</li>
+								</ul>
+							</section>
+
+						<!-- Actions -->
+							<section>
+								<ul class="actions stacked">
+									<li><a href="https://github.com/ilyan146" class="button large fit">GitHub</a></li>
+									<li><a href="https://www.linkedin.com/in/mohamedilyan/" class="button large fit">LinkedIn</a></li>
+									<li><a href="mailto:ilyan146@gmail.com" class="button large fit">Email me</a></li>
+								</ul>
+							</section>
+
+					</section>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Post -->
+							<article class="post">
+								<header>
+									<div class="title">
+										<h2>Deep Research</h2>
+										<p>From a broad question to a focused research report</p>
+									</div>
+									<div class="meta">
+										<time class="published" datetime="2025-06">June 2025</time>
+										<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
+									</div>
+								</header>
+								<span class="image featured"><img src="images/deep-research.svg" width="800" height="440" alt="Example plan for researching whether trees cool city streets: measure temperature differences and compare planting strategies." /></span>
+								<p>A question like "Can trees cool city streets?" could lead to a report about anything from air temperature to the cost of planting. The app gives you a chance to narrow the topic before it spends time searching.</p>
+
+								<h3>How it works</h3>
+								<ol>
+									<li>Enter a topic in Gradio. A clarification agent asks three questions to pin down what you want to learn.</li>
+									<li>Answer the questions. The planner uses the topic and your replies to propose two searches, each with a reason for including it.</li>
+									<li>The app sends each query to the research manager, which uses a search agent to collect and summarise web results.</li>
+									<li>The writer combines the summaries into a structured report. Gradio displays the Markdown body.</li>
+								</ol>
+								<figure>
+									<img src="images/deep-research-architecture.svg" width="700" height="500" loading="lazy" alt="Gradio sends the topic and replies to a manager that calls the clarifier, planner, search and writing agents. Gradio displays the resulting report." />
+								</figure>
+
+								<h3>Design choices</h3>
+								<ul>
+									<li><strong>The search plan comes first.</strong> For the tree example, one query can look for measured cooling while the other compares planting patterns. The writer gets findings on both parts of the question.</li>
+									<li><strong>Each stage has a defined output.</strong> Pydantic checks the structure of the questions, search plan and report before the app uses them. That checks the format, not the accuracy of the sources.</li>
+								</ul>
+
+								<h3>Built with</h3>
+								<ul class="tags">
+									<li>Python</li>
+									<li>OpenAI Agents SDK</li>
+									<li>Azure OpenAI</li>
+									<li>Pydantic</li>
+									<li>Gradio</li>
+								</ul>
+								<footer>
+									<ul class="actions">
+										<li><a href="https://github.com/ilyan146/deep_search" class="button large">Source code</a></li>
+										<li><a href="index.html#projects" class="button large">All projects</a></li>
+									</ul>
+								</footer>
+							</article>
+
+					</div>
+
+				<!-- Footer -->
+					<section id="footer">
+						<ul class="icons">
+							<li><a href="https://github.com/ilyan146" class="icon brands fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
+							<li><a href="https://www.linkedin.com/in/mohamedilyan/" class="icon brands fa-linkedin" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
+							<li><a href="mailto:ilyan146@gmail.com" class="icon solid fa-envelope" aria-label="Email"><span class="label">Email</span></a></li>
+						</ul>
+						<p class="copyright">&copy; Mohamed Ilyan. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+					</section>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

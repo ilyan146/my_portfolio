@@ -1,0 +1,160 @@
+<!DOCTYPE HTML>
+<!--
+	Future Imperfect by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>LangGraph Agentic Side Kick | Mohamed Ilyan</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="How LangGraph Agentic Side Kick works: a second agent checks the work against your instructions." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
+	</head>
+	<body class="single is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<h1><a href="index.html">Dev Portfolio</a></h1>
+						<nav class="links">
+							<ul>
+								<li><a href="index.html#projects">Projects</a></li>
+								<li><a href="index.html#more-projects">More projects</a></li>
+								<li><a href="index.html#skills">Skills</a></li>
+								<li><a href="index.html#about">About</a></li>
+								<li><a href="#footer">Contact</a></li>
+							</ul>
+						</nav>
+						<nav class="main">
+							<ul>
+								<li class="menu">
+									<a class="fa-bars" href="#menu">Menu</a>
+								</li>
+							</ul>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<section id="menu">
+
+						<!-- Links -->
+							<section>
+								<ul class="links">
+									<li>
+										<a href="index.html#projects">
+											<h3>Projects</h3>
+											<p>Featured work and how it works</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#more-projects">
+											<h3>More projects</h3>
+											<p>Smaller apps, experiments and early work</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#skills">
+											<h3>Skills</h3>
+											<p>Languages, frameworks and platforms</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#about">
+											<h3>About</h3>
+											<p>Who I am and what I do</p>
+										</a>
+									</li>
+								</ul>
+							</section>
+
+						<!-- Actions -->
+							<section>
+								<ul class="actions stacked">
+									<li><a href="https://github.com/ilyan146" class="button large fit">GitHub</a></li>
+									<li><a href="https://www.linkedin.com/in/mohamedilyan/" class="button large fit">LinkedIn</a></li>
+									<li><a href="mailto:ilyan146@gmail.com" class="button large fit">Email me</a></li>
+								</ul>
+							</section>
+
+					</section>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Post -->
+							<article class="post">
+								<header>
+									<div class="title">
+										<h2>LangGraph Agentic Side Kick</h2>
+										<p>A second agent checks the work against your instructions</p>
+									</div>
+									<div class="meta">
+										<time class="published" datetime="2025-07">July 2025</time>
+										<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
+									</div>
+								</header>
+								<span class="image featured"><img src="images/langgraph-sidekick.svg" width="800" height="440" alt="Example task: compare two train routes. The first answer misses a journey time. The revised answer includes both times and fares." /></span>
+								<p>Suppose you ask for a comparison of two train routes. An answer with both fares but only one journey time looks useful until you try to make a decision. Side Kick lets you spell out what to check before the worker starts.</p>
+
+								<h3>How it works</h3>
+								<ol>
+									<li>Enter a request and success criteria in Gradio. For the train example, ask for the fare and journey time for each route.</li>
+									<li>The worker decides whether to call a tool. LangGraph sends tool results back to the worker so it can use them in its next step.</li>
+									<li>When the worker proposes an answer, the evaluator compares it with your criteria. A missing journey time sends the task back to the worker with feedback.</li>
+									<li>The loop ends when the criteria are met or the agent needs your input. The chat shows the reply and the evaluation.</li>
+								</ol>
+								<figure>
+									<img src="images/langgraph-sidekick-architecture.svg" width="700" height="500" loading="lazy" alt="LangGraph routes work between a worker and its tools. The evaluator can return the answer for revision or finish the turn. SQLite stores checkpoints." />
+								</figure>
+
+								<h3>Design choices</h3>
+								<ul>
+									<li><strong>The reviewer has a separate job.</strong> The worker chooses tools. The evaluator decides whether the result is complete, needs another pass or needs clarification from you.</li>
+									<li><strong>Progress belongs to a conversation.</strong> LangGraph saves checkpoints in SQLite under a thread ID, keeping the state of different conversations separate.</li>
+								</ul>
+
+								<h3>Built with</h3>
+								<ul class="tags">
+									<li>LangGraph</li>
+									<li>LangChain</li>
+									<li>Azure OpenAI</li>
+									<li>Playwright</li>
+									<li>SQLite</li>
+									<li>Gradio</li>
+								</ul>
+								<footer>
+									<ul class="actions">
+										<li><a href="https://github.com/ilyan146/langgraph_sidekick" class="button large">Source code</a></li>
+										<li><a href="index.html#projects" class="button large">All projects</a></li>
+									</ul>
+								</footer>
+							</article>
+
+					</div>
+
+				<!-- Footer -->
+					<section id="footer">
+						<ul class="icons">
+							<li><a href="https://github.com/ilyan146" class="icon brands fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
+							<li><a href="https://www.linkedin.com/in/mohamedilyan/" class="icon brands fa-linkedin" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
+							<li><a href="mailto:ilyan146@gmail.com" class="icon solid fa-envelope" aria-label="Email"><span class="label">Email</span></a></li>
+						</ul>
+						<p class="copyright">&copy; Mohamed Ilyan. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+					</section>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

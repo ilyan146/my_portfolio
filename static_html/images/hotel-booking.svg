@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="'Segoe UI', Arial, sans-serif" fill="#553925">
+	<rect width="800" height="440" fill="#f5ebdf" />
+	<path d="M70 60H730V201a19 19 0 0 0 0 38V380H70V239a19 19 0 0 0 0-38Z" fill="#fffdf8" />
+	<path d="M560 60V380" stroke="#cebaa1" stroke-dasharray="8 7" stroke-width="2" />
+	<path d="M116 237H512" stroke="#e0cbb5" stroke-width="2" />
+	<g fill="#845326" font-size="18" font-weight="600" letter-spacing="2">
+		<text x="116" y="126">SAMPLE RESERVATION</text>
+		<text x="116" y="289">GUEST</text>
+		<text x="355" y="289">EXTRA</text>
+	</g>
+	<text x="113" y="195" font-family="Georgia, serif" font-size="46">Harbour Hotel</text>
+	<g font-size="26">
+		<text x="116" y="333">Sam Lee</text>
+		<text x="355" y="333">Spa package</text>
+	</g>
+	<circle cx="644" cy="192" r="45" fill="#d9eee4" />
+	<path d="M622 192l15 15 29-32" fill="none" stroke="#17634f" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" />
+	<text x="644" y="280" font-size="22" font-weight="600" text-anchor="middle" fill="#17634f">Booked</text>
+</svg>

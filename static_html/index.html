@@ -53,7 +53,7 @@
 									<li>
 										<a href="#projects">
 											<h3>Projects</h3>
-											<p>The three I'd look at first</p>
+											<p>Featured work and how it works</p>
 										</a>
 									</li>
 									<li>
@@ -98,69 +98,6 @@
 									<article class="post">
 										<header>
 											<div class="title">
-												<h2><a href="https://github.com/ilyan146/forms-pilot">Forms Pilot</a></h2>
-												<p>A browser extension that fills in web forms from your documents</p>
-											</div>
-											<div class="meta">
-												<time class="published" datetime="2026-11">November 2026</time>
-												<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
-											</div>
-										</header>
-										<a href="https://github.com/ilyan146/forms-pilot" class="image featured"><img src="images/forms-pilot.webp" width="1600" height="1000" alt="A sample customs form filled in by Forms Pilot. The side panel shows the text each value was read from, and marks one field to check because the document gives two possible codes." /></a>
-										<p>Drop in invoices, PDFs or spreadsheets, and a vision model on Azure OpenAI finds the value for each field on the page. The server then checks every value with ordinary code: dates must exist, numbers must parse and IBANs must pass their checksum.</p>
-										<p>You see where each value came from, and anything doubtful is flagged for you to check. It never submits the form for you.</p>
-										<ul class="tags">
-											<li>TypeScript</li>
-											<li>React</li>
-											<li>Chrome extension</li>
-											<li>Python</li>
-											<li>FastAPI</li>
-											<li>Azure OpenAI</li>
-											<li>Docker</li>
-										</ul>
-										<footer>
-											<ul class="actions">
-												<li><a href="https://github.com/ilyan146/forms-pilot" class="button large">Source code</a></li>
-											</ul>
-										</footer>
-									</article>
-
-								<!-- Post -->
-									<article class="post">
-										<header>
-											<div class="title">
-												<h2><a href="https://github.com/ilyan146/blog_platform">AI Blog Platform</a></h2>
-												<p>A multi-user platform where an AI agent drafts five-minute reads</p>
-											</div>
-											<div class="meta">
-												<time class="published" datetime="2026-07">July 2026</time>
-												<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
-											</div>
-										</header>
-										<a href="https://github.com/ilyan146/blog_platform" class="image featured"><img src="images/blog-platform.webp" width="1600" height="1000" loading="lazy" alt="The draft editor, with the title, excerpt and Markdown body of a sample post ready to edit." /></a>
-										<p>Give it a topic and a tone, and a Pydantic AI agent writes a draft for you to edit and publish. The agent has to return a fixed structure, so a malformed answer is rejected instead of saved.</p>
-										<p>The agent is a separate package that knows nothing about the web app or its database. That lets the tests run the whole journey, from sign-up to published post, without calling Azure.</p>
-										<ul class="tags">
-											<li>Python</li>
-											<li>Pydantic AI</li>
-											<li>Azure OpenAI</li>
-											<li>FastAPI</li>
-											<li>PostgreSQL</li>
-											<li>React</li>
-											<li>TypeScript</li>
-											<li>Docker</li>
-										</ul>
-										<footer>
-											<ul class="actions">
-												<li><a href="https://github.com/ilyan146/blog_platform" class="button large">Source code</a></li>
-											</ul>
-										</footer>
-									</article>
-
-								<!-- Post -->
-									<article class="post">
-										<header>
-											<div class="title">
 												<h2><a href="single.html">Virtual You</a></h2>
 												<p>A resume assistant that answers questions about my experience</p>
 											</div>
@@ -169,7 +106,7 @@
 												<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
 											</div>
 										</header>
-										<a href="single.html" class="image featured"><img src="images/virtual-you.webp" width="1600" height="1000" loading="lazy" alt="A sample chat in which the assistant answers questions about Ilyan's degrees and his move into AI." /></a>
+										<a href="single.html" class="image featured"><img src="images/virtual-you.webp" width="1600" height="1000" alt="A sample chat in which the assistant answers questions about Ilyan's degrees and his move into AI." /></a>
 										<p>Virtual You lets people ask questions instead of reading my CV. An agent built with the OpenAI Agents SDK looks things up in my documents through an MCP server, then streams back an answer. It's told to say when it isn't sure, rather than make something up.</p>
 										<ul class="tags">
 											<li>OpenAI Agents SDK</li>
@@ -185,6 +122,218 @@
 											<ul class="actions">
 												<li><a href="single.html" class="button large">How it works</a></li>
 												<li><a href="https://github.com/ilyan146/openai_sdk_resume_assistant" class="button large">Source code</a></li>
+											</ul>
+										</footer>
+									</article>
+
+								<!-- Post -->
+									<article class="post">
+										<header>
+											<div class="title">
+												<h2><a href="langgraph-sidekick.html">LangGraph Agentic Side Kick</a></h2>
+												<p>A second agent checks the work against your instructions</p>
+											</div>
+											<div class="meta">
+												<time class="published" datetime="2025-07">July 2025</time>
+												<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
+											</div>
+										</header>
+										<a href="langgraph-sidekick.html" class="image featured"><img src="images/langgraph-sidekick.svg" width="800" height="440" loading="lazy" alt="Example task: compare two train routes. The first answer misses a journey time. The revised answer includes both times and fares." /></a>
+										<p>Give the worker a task and tell it what a good answer should include. It can search the web, use a browser and work with files. A separate evaluator checks the result and sends it back with feedback if something is missing.</p>
+										<ul class="tags">
+											<li>LangGraph</li>
+											<li>LangChain</li>
+											<li>Azure OpenAI</li>
+											<li>Playwright</li>
+											<li>SQLite</li>
+											<li>Gradio</li>
+										</ul>
+										<footer>
+											<ul class="actions">
+												<li><a href="langgraph-sidekick.html" class="button large">How it works</a></li>
+												<li><a href="https://github.com/ilyan146/langgraph_sidekick" class="button large">Source code</a></li>
+											</ul>
+										</footer>
+									</article>
+
+								<!-- Post -->
+									<article class="post">
+										<header>
+											<div class="title">
+												<h2><a href="langchain-chatbot.html">LangChain Chatbot</a></h2>
+												<p>A command-line chatbot that can look up facts and run calculations</p>
+											</div>
+											<div class="meta">
+												<time class="published" datetime="2025-10">October 2025</time>
+												<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
+											</div>
+										</header>
+										<a href="langchain-chatbot.html" class="image featured"><img src="images/langchain-chatbot.svg" width="800" height="440" loading="lazy" alt="Example query: how long is a marathon in miles? A lookup gives 42.195 kilometres and a Python calculation gives 26.22 miles." /></a>
+										<p>Some questions need both a source and a calculation. This chatbot can search Wikipedia, YouTube or DuckDuckGo, then use Python or a maths tool to work out the answer.</p>
+										<ul class="tags">
+											<li>Python</li>
+											<li>LangChain</li>
+											<li>Databricks</li>
+											<li>Wikipedia</li>
+											<li>DuckDuckGo</li>
+											<li>YouTube</li>
+											<li>Docker</li>
+										</ul>
+										<footer>
+											<ul class="actions">
+												<li><a href="langchain-chatbot.html" class="button large">How it works</a></li>
+												<li><a href="https://github.com/ilyan146/agentic_chatbot_langchain" class="button large">Source code</a></li>
+											</ul>
+										</footer>
+									</article>
+
+								<!-- Post -->
+									<article class="post">
+										<header>
+											<div class="title">
+												<h2><a href="deep-research.html">Deep Research</a></h2>
+												<p>From a broad question to a focused research report</p>
+											</div>
+											<div class="meta">
+												<time class="published" datetime="2025-06">June 2025</time>
+												<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
+											</div>
+										</header>
+										<a href="deep-research.html" class="image featured"><img src="images/deep-research.svg" width="800" height="440" loading="lazy" alt="Example plan for researching whether trees cool city streets: measure temperature differences and compare planting strategies." /></a>
+										<p>Deep Research asks three questions before it starts searching. Your answers shape the search plan, and a writing agent turns the findings into a Markdown report.</p>
+										<ul class="tags">
+											<li>Python</li>
+											<li>OpenAI Agents SDK</li>
+											<li>Azure OpenAI</li>
+											<li>Pydantic</li>
+											<li>Gradio</li>
+										</ul>
+										<footer>
+											<ul class="actions">
+												<li><a href="deep-research.html" class="button large">How it works</a></li>
+												<li><a href="https://github.com/ilyan146/deep_search" class="button large">Source code</a></li>
+											</ul>
+										</footer>
+									</article>
+
+								<!-- Post -->
+									<article class="post">
+										<header>
+											<div class="title">
+												<h2><a href="hotel-booking.html">Hotel Booking Application</a></h2>
+												<p>A command-line booking system with an optional spa package</p>
+											</div>
+											<div class="meta">
+												<time class="published" datetime="2023-05">May 2023</time>
+												<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
+											</div>
+										</header>
+										<a href="hotel-booking.html" class="image featured"><img src="images/hotel-booking.svg" width="800" height="440" loading="lazy" alt="Illustration of a sample reservation for Sam Lee at Harbour Hotel, with a spa package." /></a>
+										<p>Pick a hotel from the list and the app checks availability, verifies a sample card and prints a reservation ticket. It saves the booking so the next person cannot book the same hotel.</p>
+										<ul class="tags">
+											<li>Python</li>
+											<li>Pandas</li>
+											<li>Object-oriented programming</li>
+											<li>CSV</li>
+										</ul>
+										<footer>
+											<ul class="actions">
+												<li><a href="hotel-booking.html" class="button large">How it works</a></li>
+												<li><a href="https://github.com/ilyan146/Hotel_Booking_App_OOP" class="button large">Source code</a></li>
+											</ul>
+										</footer>
+									</article>
+
+								<!-- Post -->
+									<article class="post">
+										<header>
+											<div class="title">
+												<h2><a href="weather-scraper.html">Weather Web Scraper</a></h2>
+												<p>A temperature history built one reading at a time</p>
+											</div>
+											<div class="meta">
+												<time class="published" datetime="2023-05">May 2023</time>
+												<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
+											</div>
+										</header>
+										<a href="weather-scraper.html" class="image featured"><img src="images/weather-scraper.svg" width="800" height="440" loading="lazy" alt="Illustrative line chart of sample temperatures recorded over an hour, rising from 14.5 to 15.7 degrees Celsius." /></a>
+										<p>The scraper reads the global average temperature shown on a web page and saves each observation in SQLite. A Streamlit app plots the readings over time so you can see how the value changed between visits.</p>
+										<ul class="tags">
+											<li>Python</li>
+											<li>Requests</li>
+											<li>Selectorlib</li>
+											<li>SQLite</li>
+											<li>Plotly Express</li>
+											<li>Streamlit</li>
+										</ul>
+										<footer>
+											<ul class="actions">
+												<li><a href="weather-scraper.html" class="button large">How it works</a></li>
+											</ul>
+										</footer>
+									</article>
+
+								<!-- Post -->
+									<article class="post">
+										<header>
+											<div class="title">
+												<h2><a href="forms-pilot.html">Forms Pilot</a></h2>
+												<p>A browser extension that fills in web forms from your documents</p>
+											</div>
+											<div class="meta">
+												<time class="published" datetime="2026-11">November 2026</time>
+												<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
+											</div>
+										</header>
+										<a href="forms-pilot.html" class="image featured"><img src="images/forms-pilot.webp" width="1600" height="1000" loading="lazy" alt="A sample customs form filled in by Forms Pilot. The side panel shows the text each value was read from, and marks one field to check because the document gives two possible codes." /></a>
+										<p>Drop in invoices, PDFs or spreadsheets, and a vision model on Azure OpenAI finds the value for each field on the page. The server then checks every value with ordinary code: dates must exist, numbers must parse and IBANs must pass their checksum.</p>
+										<p>You see where each value came from, and anything doubtful is flagged for you to check. It never submits the form for you.</p>
+										<ul class="tags">
+											<li>TypeScript</li>
+											<li>React</li>
+											<li>Chrome extension</li>
+											<li>Python</li>
+											<li>FastAPI</li>
+											<li>Azure OpenAI</li>
+											<li>Docker</li>
+										</ul>
+										<footer>
+											<ul class="actions">
+												<li><a href="forms-pilot.html" class="button large">How it works</a></li>
+												<li><a href="https://github.com/ilyan146/forms-pilot" class="button large">Source code</a></li>
+											</ul>
+										</footer>
+									</article>
+
+								<!-- Post -->
+									<article class="post">
+										<header>
+											<div class="title">
+												<h2><a href="blog-platform.html">Blog Platform</a></h2>
+												<p>A multi-user platform where an AI agent drafts five-minute reads</p>
+											</div>
+											<div class="meta">
+												<time class="published" datetime="2026-07">July 2026</time>
+												<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
+											</div>
+										</header>
+										<a href="blog-platform.html" class="image featured"><img src="images/blog-platform.webp" width="1600" height="1000" loading="lazy" alt="The draft editor, with the title, excerpt and Markdown body of a sample post ready to edit." /></a>
+										<p>Give it a topic and a tone, and a Pydantic AI agent writes a draft for you to edit and publish. The agent has to return a fixed structure, so a malformed answer is rejected instead of saved.</p>
+										<p>The agent is a separate package that knows nothing about the web app or its database. That lets the tests run the whole journey, from sign-up to published post, without calling Azure.</p>
+										<ul class="tags">
+											<li>Python</li>
+											<li>Pydantic AI</li>
+											<li>Azure OpenAI</li>
+											<li>FastAPI</li>
+											<li>PostgreSQL</li>
+											<li>React</li>
+											<li>TypeScript</li>
+											<li>Docker</li>
+										</ul>
+										<footer>
+											<ul class="actions">
+												<li><a href="blog-platform.html" class="button large">How it works</a></li>
+												<li><a href="https://github.com/ilyan146/blog_platform" class="button large">Source code</a></li>
 											</ul>
 										</footer>
 									</article>
@@ -211,37 +360,6 @@
 											<li>Hugging Face</li>
 											<li>MCP</li>
 											<li>Rust</li>
-										</ul>
-									</article>
-									<article class="project">
-										<h4><a href="https://github.com/ilyan146/agentic_chatbot_langchain">LangChain Chatbot</a></h4>
-										<time class="published" datetime="2025-10">October 2025</time>
-										<p>A chatbot in Docker that can search Wikipedia, YouTube and DuckDuckGo, and run Python to work out an answer.</p>
-										<ul class="tags">
-											<li>LangChain</li>
-											<li>Databricks</li>
-											<li>Docker</li>
-										</ul>
-									</article>
-									<article class="project">
-										<h4><a href="https://github.com/ilyan146/langgraph_sidekick">LangGraph Sidekick</a></h4>
-										<time class="published" datetime="2025-09">September 2025</time>
-										<p>A worker agent with browser, search, file and email tools. A second agent checks the result against your success criteria and sends it back if it falls short.</p>
-										<ul class="tags">
-											<li>LangGraph</li>
-											<li>Playwright</li>
-											<li>Databricks</li>
-											<li>Gradio</li>
-										</ul>
-									</article>
-									<article class="project">
-										<h4><a href="https://github.com/ilyan146/deep_search">Deep Research</a></h4>
-										<time class="published" datetime="2025-06">June 2025</time>
-										<p>Asks three clarifying questions, plans the web searches, then writes up what it finds as a report.</p>
-										<ul class="tags">
-											<li>OpenAI Agents SDK</li>
-											<li>Azure OpenAI</li>
-											<li>Gradio</li>
 										</ul>
 									</article>
 									<article class="project">
@@ -275,15 +393,6 @@
 											<li>React</li>
 											<li>Tailwind CSS</li>
 											<li>Vite</li>
-										</ul>
-									</article>
-									<article class="project">
-										<h4><a href="https://github.com/ilyan146/Hotel_Booking_App_OOP">Hotel Booking</a></h4>
-										<time class="published" datetime="2023-05">May 2023</time>
-										<p>A command-line app that checks availability, verifies the card and prints a booking confirmation.</p>
-										<ul class="tags">
-											<li>Python</li>
-											<li>Pandas</li>
 										</ul>
 									</article>
 									<article class="project">
