@@ -17,8 +17,8 @@ This is a simple web app to showcase interesting projects with:
 
 To preview it, open `static_html/index.html` in a browser.
 
-- **Add a project:** in `static_html/index.html`, copy an `<article class="project">` block under More projects and change the link, date, description and tags.
-- **Feature a project:** place an `<article class="post">` in `#projects` in display order, removing any duplicate under More projects. Copy `single.html` to a new page in `static_html/` and update its metadata, walkthrough, diagram, design choices and tools. Put images in `static_html/images/`. Link the title, image and **How it works** button to the page; only link **Source code** to a public repository.
+- **Add a project:** in `static_html/more-projects.html`, copy an `<article class="project">` block in the relevant category and change the link, date, one-sentence highlight and tags. Keep the short preview in `static_html/index.html` representative of the collection.
+- **Feature a project:** place an `<article class="post">` in `#projects` in `static_html/index.html` in display order, removing any duplicate from `more-projects.html`. Copy `single.html` to a new page in `static_html/` and update its metadata, walkthrough, diagram, design choices and tools. Put images in `static_html/images/`. Link the title, image and **How it works** button to the page; only link **Source code** to a public repository.
 - **Update the profile:** edit `static_html/skills.html`, `static_html/about.html` or `static_html/contact.html`. Add skills as `<li>` items in the relevant group and link to a project that demonstrates them.
 - **Change navigation:** keep the header links and slide-out menu in sync across all pages in `static_html/`. The site uses plain HTML without a build step.
 - **Change the styling:** edit `assets/css/custom.css`. `main.css` is the original template.
