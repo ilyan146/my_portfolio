@@ -11,6 +11,17 @@ This is a simple web app to showcase interesting projects with:
 ### AI Tools
 - ![Openai](https://img.shields.io/badge/OpenAIAgentsSDK-red?logo=openai)
 
+## GitHub Pages site
+
+<https://ilyan146.github.io/my_portfolio/> is the static site in `static_html/`. Every push to `master` publishes it.
+
+To preview it, open `static_html/index.html` in a browser.
+
+- **Add a project:** in `static_html/index.html`, copy an `<article class="project">` block under More projects and change the link, date, description and tags.
+- **Feature a project:** place an `<article class="post">` in `#projects` in display order, removing any duplicate under More projects. Copy `single.html` to a new page in `static_html/` and update its metadata, walkthrough, diagram, design choices and tools. Put images in `static_html/images/`. Link the title, image and **How it works** button to the page; only link **Source code** to a public repository.
+- **Add a skill:** add an `<li>` to the right list under `<!-- Skills -->` in `index.html`.
+- **Change the styling:** edit `assets/css/custom.css`. `main.css` is the original template.
+
 
 
 

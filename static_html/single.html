@@ -4,12 +4,14 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>Single - My Portfolio</title>
+		<title>Virtual You | Mohamed Ilyan</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="How Virtual You works: a resume assistant built with the OpenAI Agents SDK, MCP, ChromaDB, FastAPI and React." />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
 	</head>
 	<body class="single is-preload">
 
@@ -21,21 +23,15 @@
 						<h1><a href="index.html">Dev Portfolio</a></h1>
 						<nav class="links">
 							<ul>
-								<li><a href="index.html">Home</a></li>
-								<li><a href="#">Ipsum</a></li>
-								<li><a href="#">Feugiat</a></li>
-								<li><a href="#">Tempus</a></li>
-								<li><a href="#">Adipiscing</a></li>
+								<li><a href="index.html#projects">Projects</a></li>
+								<li><a href="index.html#more-projects">More projects</a></li>
+								<li><a href="index.html#skills">Skills</a></li>
+								<li><a href="index.html#about">About</a></li>
+								<li><a href="#footer">Contact</a></li>
 							</ul>
 						</nav>
 						<nav class="main">
 							<ul>
-								<li class="search">
-									<a class="fa-search" href="#search">Search</a>
-									<form id="search" method="get" action="#">
-										<input type="text" name="query" placeholder="Search" />
-									</form>
-								</li>
 								<li class="menu">
 									<a class="fa-bars" href="#menu">Menu</a>
 								</li>
@@ -46,38 +42,31 @@
 				<!-- Menu -->
 					<section id="menu">
 
-						<!-- Search -->
-							<section>
-								<form class="search" method="get" action="#">
-									<input type="text" name="query" placeholder="Search" />
-								</form>
-							</section>
-
 						<!-- Links -->
 							<section>
 								<ul class="links">
 									<li>
-										<a href="#">
-											<h3>Lorem ipsum</h3>
-											<p>Feugiat tempus veroeros dolor</p>
+										<a href="index.html#projects">
+											<h3>Projects</h3>
+											<p>Featured work and how it works</p>
 										</a>
 									</li>
 									<li>
-										<a href="#">
-											<h3>Dolor sit amet</h3>
-											<p>Sed vitae justo condimentum</p>
+										<a href="index.html#more-projects">
+											<h3>More projects</h3>
+											<p>Smaller apps, experiments and early work</p>
 										</a>
 									</li>
 									<li>
-										<a href="#">
-											<h3>Feugiat veroeros</h3>
-											<p>Phasellus sed ultricies mi congue</p>
+										<a href="index.html#skills">
+											<h3>Skills</h3>
+											<p>Languages, frameworks and platforms</p>
 										</a>
 									</li>
 									<li>
-										<a href="#">
-											<h3>Etiam sed consequat</h3>
-											<p>Porta lectus amet ultricies</p>
+										<a href="index.html#about">
+											<h3>About</h3>
+											<p>Who I am and what I do</p>
 										</a>
 									</li>
 								</ul>
@@ -86,7 +75,9 @@
 						<!-- Actions -->
 							<section>
 								<ul class="actions stacked">
-									<li><a href="#" class="button large fit">Log In</a></li>
+									<li><a href="https://github.com/ilyan146" class="button large fit">GitHub</a></li>
+									<li><a href="https://www.linkedin.com/in/mohamedilyan/" class="button large fit">LinkedIn</a></li>
+									<li><a href="mailto:ilyan146@gmail.com" class="button large fit">Email me</a></li>
 								</ul>
 							</section>
 
@@ -99,26 +90,53 @@
 							<article class="post">
 								<header>
 									<div class="title">
-										<h2><a href="#">Virtual You</a></h2>
-										<p>An extensive Agentic Application using React, FastAPI, MCP and MongoDB
-                                            that serves as a virtual representative of yourself</p>
+										<h2>Virtual You</h2>
+										<p>A resume assistant that answers questions about my experience</p>
 									</div>
 									<div class="meta">
-										<time class="published" datetime="2015-11-01">November 1, 2015</time>
-										<a href="#" class="author"><span class="name">Mohamed Ilyan</span><img
-                                                src="images/ilyan_image.jpeg" alt="" /></a>
+										<time class="published" datetime="2025-12">December 2025</time>
+										<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
 									</div>
 								</header>
-								<span class="image featured"><img src="images/17.png" alt="" /></span>
-								<p>This app includes the bunch of stuff here like thi maybe put some images of the
-                                    architecture and so on</p>
-								<p>Add badges here for showing nice things</p>
+								<span class="image featured"><img src="images/virtual-you.webp" width="1600" height="1000" alt="A sample chat in which the assistant answers questions about Ilyan's degrees and his move into AI." /></span>
+								<p>Virtual You lets people ask questions instead of reading my CV. An AI agent answers as me, using the documents I've given it. It's told to look things up before every answer, and to say when it isn't sure rather than make something up.</p>
+
+								<h3>How it works</h3>
+								<ol>
+									<li>You sign in and ask a question in the React app. Your chats are saved to your own account in MongoDB.</li>
+									<li>The FastAPI back end passes your question to the resume agent, along with the last few messages for context.</li>
+									<li>The resume agent asks a second agent to search my documents. That agent finds the closest matches in ChromaDB and reports back.</li>
+									<li>The answer streams onto the page as it's written.</li>
+								</ol>
+								<figure>
+									<img src="images/virtual-you-architecture.svg" width="770" height="640" loading="lazy" alt="Architecture diagram. The React app talks to a FastAPI back end, which stores accounts and chats in MongoDB and passes questions to the resume agent. The resume agent uses Azure OpenAI as its language model and reaches two MCP servers: a search agent backed by ChromaDB, and Playwright browser tools." />
+								</figure>
+
+								<h3>Design choices</h3>
+								<ul>
+									<li><strong>Search is its own MCP server.</strong> Other agents can use it without knowing how the documents are stored.</li>
+									<li><strong>New documents can be added in the app.</strong> Upload a PDF or text file and the agent can use it in its answers.</li>
+									<li><strong>Chats are private to each user.</strong> The API checks that a chat belongs to you before it opens or deletes it.</li>
+								</ul>
+
+								<h3>Built with</h3>
+								<ul class="tags">
+									<li>OpenAI Agents SDK</li>
+									<li>MCP</li>
+									<li>FastMCP</li>
+									<li>Azure OpenAI</li>
+									<li>ChromaDB</li>
+									<li>FastAPI</li>
+									<li>MongoDB</li>
+									<li>React</li>
+									<li>Vite</li>
+									<li>Tailwind CSS</li>
+									<li>Docker</li>
+								</ul>
 								<footer>
-									<ul class="stats">
-										<li><a href="#">General</a></li>
-                                        <li><a href="https://github.com/ilyan146/openai_sdk_resume_assistant"> source code</li>
-<!--										<li><a href="#" class="icon solid fa-heart">28</a></li>-->
-<!--										<li><a href="#" class="icon solid fa-comment">128</a></li>-->
+									<ul class="actions">
+										<li><a href="https://github.com/ilyan146/openai_sdk_resume_assistant" class="button large">Source code</a></li>
+										<li><a href="index.html#projects" class="button large">All projects</a></li>
 									</ul>
 								</footer>
 							</article>
@@ -128,13 +146,11 @@
 				<!-- Footer -->
 					<section id="footer">
 						<ul class="icons">
-<!--							<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>-->
-<!--							<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>-->
-							<li><a href="#" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-<!--							<li><a href="#" class="icon solid fa-rss"><span class="label">RSS</span></a></li>-->
-							<li><a href="#" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+							<li><a href="https://github.com/ilyan146" class="icon brands fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
+							<li><a href="https://www.linkedin.com/in/mohamedilyan/" class="icon brands fa-linkedin" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
+							<li><a href="mailto:ilyan146@gmail.com" class="icon solid fa-envelope" aria-label="Email"><span class="label">Email</span></a></li>
 						</ul>
-<!--						<p class="copyright">&copy; Untitled. Design: <a href="http://html5up.net">HTML5 UP</a>. Images: <a href="http://unsplash.com">Unsplash</a>.</p>-->
+						<p class="copyright">&copy; Mohamed Ilyan. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
 					</section>
 
 			</div>

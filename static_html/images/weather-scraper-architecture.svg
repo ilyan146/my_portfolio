@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" font-family="'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" fill="#3c3b3b">
+	<defs>
+		<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+			<path d="M0 0L10 5L0 10Z" fill="#757575" />
+		</marker>
+	</defs>
+	<g fill="none" stroke="#757575" stroke-width="2">
+		<path d="M185 112V146" marker-end="url(#arrow)" />
+		<path d="M185 232V266" marker-end="url(#arrow)" />
+		<path d="M185 352V386" marker-end="url(#arrow)" />
+		<path d="M398 190H318" marker-end="url(#arrow)" />
+		<path d="M398 310H318" marker-end="url(#arrow)" />
+		<path d="M318 430H398" marker-end="url(#arrow)" />
+	</g>
+	<g transform="translate(185 70)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Requests</text>
+		<text y="22" font-size="18" fill="#555">Download HTML</text>
+	</g>
+	<g transform="translate(185 190)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#e6f6f5" stroke="#2ebaae" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Selectorlib</text>
+		<text y="22" font-size="18" fill="#555">Extract temperature</text>
+	</g>
+	<g transform="translate(185 310)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#e6f6f5" stroke="#2ebaae" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">SQLite</text>
+		<text y="22" font-size="18" fill="#555">Save observations</text>
+	</g>
+	<g transform="translate(185 430)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Plotly Express</text>
+		<text y="22" font-size="18" fill="#555">Build line chart</text>
+	</g>
+	<g transform="translate(535 190)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">YAML</text>
+		<text y="22" font-size="18" fill="#555">Page selectors</text>
+	</g>
+	<g transform="translate(535 310)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Local clock</text>
+		<text y="22" font-size="18" fill="#555">Collection time</text>
+	</g>
+	<g transform="translate(535 430)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Streamlit</text>
+		<text y="22" font-size="18" fill="#555">Display chart</text>
+	</g>
+</svg>

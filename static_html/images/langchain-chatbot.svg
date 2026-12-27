@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="'Segoe UI', Arial, sans-serif" fill="#f6f8ff">
+	<rect width="800" height="440" fill="#17243a" />
+	<g fill="#8396af">
+		<circle cx="51" cy="48" r="7" /><circle cx="76" cy="48" r="7" /><circle cx="101" cy="48" r="7" />
+	</g>
+	<text x="755" y="55" text-anchor="end" font-size="18" letter-spacing="3" fill="#c6d4e7">EXAMPLE QUERY</text>
+	<path d="M0 91H800" stroke="#3c4a63" />
+	<text x="45" y="157" font-size="32" font-weight="600"><tspan fill="#76e0ce">&gt; </tspan>How long is a marathon in miles?</text>
+	<g font-size="23" font-family="Consolas, monospace">
+		<text x="50" y="232" fill="#76e0ce">Wikipedia</text>
+		<text x="250" y="232">42.195 kilometres</text>
+		<text x="50" y="285" fill="#76e0ce">Python</text>
+		<text x="250" y="285">round(42.195 / 1.609344, 2)</text>
+	</g>
+	<rect x="45" y="329" width="710" height="70" rx="8" fill="#233c52" />
+	<text x="70" y="375" font-size="28">A marathon is <tspan fill="#76e0ce" font-weight="700">26.22 miles</tspan> long.</text>
+</svg>

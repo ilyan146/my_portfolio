@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" font-family="'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" fill="#3c3b3b">
+	<defs>
+		<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+			<path d="M0 0L10 5L0 10Z" fill="#757575" />
+		</marker>
+	</defs>
+	<g fill="none" stroke="#757575" stroke-width="2">
+		<path d="M185 112V146" marker-end="url(#arrow)" />
+		<path d="M185 232V266" marker-end="url(#arrow)" />
+		<path d="M185 352V386" marker-end="url(#arrow)" />
+		<path d="M318 190H398" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+		<path d="M52 310H23V190H52" marker-end="url(#arrow)" />
+		<path d="M318 165H360V70H398" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+	</g>
+	<g transform="translate(185 70)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Gradio</text>
+		<text y="22" font-size="18" fill="#555">Task and criteria</text>
+	</g>
+	<g transform="translate(185 190)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#e6f6f5" stroke="#2ebaae" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Worker</text>
+		<text y="22" font-size="18" fill="#555">Azure OpenAI</text>
+	</g>
+	<g transform="translate(185 310)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#e6f6f5" stroke="#2ebaae" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Evaluator</text>
+		<text y="22" font-size="18" fill="#555">Check the answer</text>
+	</g>
+	<g transform="translate(185 430)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Gradio</text>
+		<text y="22" font-size="18" fill="#555">Reply and feedback</text>
+	</g>
+	<g transform="translate(535 70)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">SQLite</text>
+		<text y="22" font-size="18" fill="#555">Graph checkpoints</text>
+	</g>
+	<g transform="translate(535 190)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Tools</text>
+		<text y="22" font-size="18" fill="#555">Browser, search, files</text>
+	</g>
+</svg>

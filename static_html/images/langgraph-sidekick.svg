@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="'Segoe UI', Arial, sans-serif" fill="#163d39">
+	<rect width="800" height="440" fill="#e4f3ef" />
+	<text x="52" y="58" font-size="18" font-weight="700" letter-spacing="3">EXAMPLE TASK</text>
+	<text x="50" y="108" font-size="36" font-weight="600">Compare two train routes.</text>
+	<text x="52" y="150" font-size="24">Include the fare and journey time for each.</text>
+	<rect x="50" y="192" width="305" height="194" rx="12" fill="#fff" />
+	<rect x="445" y="192" width="305" height="194" rx="12" fill="#145c54" />
+	<path d="M370 289h58m-15-15 15 15-15 15" fill="none" stroke="#188576" stroke-width="4" />
+	<g font-size="25" font-weight="600">
+		<text x="80" y="243">First attempt</text>
+		<text x="475" y="243" fill="#fff">After feedback</text>
+	</g>
+	<g font-size="23">
+		<text x="119" y="300">Both fares</text>
+		<text x="119" y="347">One time missing</text>
+		<text x="514" y="300" fill="#fff">Both fares</text>
+		<text x="514" y="347" fill="#fff">Both times</text>
+	</g>
+	<g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M81 291l7 7 15-17" stroke="#13816e" />
+		<path d="M81 338h21" stroke="#ad661e" />
+		<path d="M476 291l7 7 15-17m-22 57 7 7 15-17" stroke="#8af1cf" />
+	</g>
+</svg>

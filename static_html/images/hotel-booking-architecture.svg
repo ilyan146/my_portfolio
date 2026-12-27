@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" font-family="'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" fill="#3c3b3b">
+	<defs>
+		<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+			<path d="M0 0L10 5L0 10Z" fill="#757575" />
+		</marker>
+	</defs>
+	<g fill="none" stroke="#757575" stroke-width="2">
+		<path d="M185 112V146" marker-end="url(#arrow)" />
+		<path d="M185 232V266" marker-end="url(#arrow)" />
+		<path d="M185 352V386" marker-end="url(#arrow)" />
+		<path d="M318 190H398" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+		<path d="M398 310H318" marker-end="url(#arrow)" />
+		<path d="M318 430H398" marker-end="url(#arrow)" />
+	</g>
+	<g transform="translate(185 70)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Terminal</text>
+		<text y="22" font-size="18" fill="#555">Hotel ID</text>
+	</g>
+	<g transform="translate(185 190)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#e6f6f5" stroke="#2ebaae" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Hotel</text>
+		<text y="22" font-size="18" fill="#555">Check availability</text>
+	</g>
+	<g transform="translate(185 310)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#e6f6f5" stroke="#2ebaae" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Card checks</text>
+		<text y="22" font-size="18" fill="#555">Validate and verify</text>
+	</g>
+	<g transform="translate(185 430)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Reservation</text>
+		<text y="22" font-size="18" fill="#555">Print ticket</text>
+	</g>
+	<g transform="translate(535 190)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Hotels CSV</text>
+		<text y="22" font-size="18" fill="#555">Read and update</text>
+	</g>
+	<g transform="translate(535 310)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Sample records</text>
+		<text y="22" font-size="18" fill="#555">Card and password</text>
+	</g>
+	<g transform="translate(535 430)">
+		<rect x="-130" y="-40" width="260" height="80" rx="5" fill="#f4f4f4" stroke="#c9c9c9" stroke-width="2" />
+		<text y="-5" font-size="22" font-weight="600">Optional spa</text>
+		<text y="22" font-size="18" fill="#555">Print extra ticket</text>
+	</g>
+</svg>

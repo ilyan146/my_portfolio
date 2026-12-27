@@ -1,0 +1,162 @@
+<!DOCTYPE HTML>
+<!--
+	Future Imperfect by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>LangChain Chatbot | Mohamed Ilyan</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="How LangChain Chatbot works: a command-line chatbot that can look up facts and run calculations." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/custom.css" />
+	</head>
+	<body class="single is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<h1><a href="index.html">Dev Portfolio</a></h1>
+						<nav class="links">
+							<ul>
+								<li><a href="index.html#projects">Projects</a></li>
+								<li><a href="index.html#more-projects">More projects</a></li>
+								<li><a href="index.html#skills">Skills</a></li>
+								<li><a href="index.html#about">About</a></li>
+								<li><a href="#footer">Contact</a></li>
+							</ul>
+						</nav>
+						<nav class="main">
+							<ul>
+								<li class="menu">
+									<a class="fa-bars" href="#menu">Menu</a>
+								</li>
+							</ul>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<section id="menu">
+
+						<!-- Links -->
+							<section>
+								<ul class="links">
+									<li>
+										<a href="index.html#projects">
+											<h3>Projects</h3>
+											<p>Featured work and how it works</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#more-projects">
+											<h3>More projects</h3>
+											<p>Smaller apps, experiments and early work</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#skills">
+											<h3>Skills</h3>
+											<p>Languages, frameworks and platforms</p>
+										</a>
+									</li>
+									<li>
+										<a href="index.html#about">
+											<h3>About</h3>
+											<p>Who I am and what I do</p>
+										</a>
+									</li>
+								</ul>
+							</section>
+
+						<!-- Actions -->
+							<section>
+								<ul class="actions stacked">
+									<li><a href="https://github.com/ilyan146" class="button large fit">GitHub</a></li>
+									<li><a href="https://www.linkedin.com/in/mohamedilyan/" class="button large fit">LinkedIn</a></li>
+									<li><a href="mailto:ilyan146@gmail.com" class="button large fit">Email me</a></li>
+								</ul>
+							</section>
+
+					</section>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Post -->
+							<article class="post">
+								<header>
+									<div class="title">
+										<h2>LangChain Chatbot</h2>
+										<p>A command-line chatbot that can look up facts and run calculations</p>
+									</div>
+									<div class="meta">
+										<time class="published" datetime="2025-10">October 2025</time>
+										<a href="https://github.com/ilyan146" class="author"><span class="name">Mohamed Ilyan</span><img src="images/ilyan_image.jpeg" alt="" /></a>
+									</div>
+								</header>
+								<span class="image featured"><img src="images/langchain-chatbot.svg" width="800" height="440" alt="Example query: how long is a marathon in miles? A lookup gives 42.195 kilometres and a Python calculation gives 26.22 miles." /></span>
+								<p>How long is a marathon in miles? The chatbot can look up the official distance in kilometres and pass that number to Python for the conversion. That small example shows how one tool can supply the input for another.</p>
+
+								<h3>How it works</h3>
+								<ol>
+									<li>Type a question in the terminal. LangChain passes it to a model hosted on Databricks along with descriptions of the available tools.</li>
+									<li>The agent can answer directly or select a tool. For the marathon question, it might start with Wikipedia.</li>
+									<li>LangChain gives the result back to the model. It can now ask Python to divide 42.195 by 1.609344 and round to two decimal places.</li>
+									<li>Once the agent has an answer, the terminal prints the result and prompts for another question.</li>
+								</ol>
+								<figure>
+									<img src="images/langchain-chatbot-architecture.svg" width="700" height="500" loading="lazy" alt="The terminal sends a question to a LangChain agent using a Databricks model. The agent can call search and calculation tools before returning the answer." />
+								</figure>
+
+								<h3>Design choices</h3>
+								<ul>
+									<li><strong>The question determines the tools.</strong> A search for a video and a unit conversion use the same chat interface. The agent chooses which tools to call rather than running every tool on every turn.</li>
+									<li><strong>The steps are visible.</strong> Verbose output shows the tool calls and their results, so you can check whether an unexpected answer came from the lookup or the calculation.</li>
+									<li><strong>It runs locally.</strong> The project includes a Docker setup. The Python tool executes code, so this is a development tool for trusted input, not a public chat service.</li>
+								</ul>
+
+								<h3>Built with</h3>
+								<ul class="tags">
+									<li>Python</li>
+									<li>LangChain</li>
+									<li>Databricks</li>
+									<li>Wikipedia</li>
+									<li>DuckDuckGo</li>
+									<li>YouTube</li>
+									<li>Docker</li>
+								</ul>
+								<footer>
+									<ul class="actions">
+										<li><a href="https://github.com/ilyan146/agentic_chatbot_langchain" class="button large">Source code</a></li>
+										<li><a href="index.html#projects" class="button large">All projects</a></li>
+									</ul>
+								</footer>
+							</article>
+
+					</div>
+
+				<!-- Footer -->
+					<section id="footer">
+						<ul class="icons">
+							<li><a href="https://github.com/ilyan146" class="icon brands fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
+							<li><a href="https://www.linkedin.com/in/mohamedilyan/" class="icon brands fa-linkedin" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
+							<li><a href="mailto:ilyan146@gmail.com" class="icon solid fa-envelope" aria-label="Email"><span class="label">Email</span></a></li>
+						</ul>
+						<p class="copyright">&copy; Mohamed Ilyan. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+					</section>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
